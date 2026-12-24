@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Jhair Torres Chávez — Junior Backend Developer" width="100%" />
+<img src="./assets/banner.png" alt="Jhair Torres Chávez — Junior Backend Developer" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/jhair-torres-chavez/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:jhtorres.chavez@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1F4E79?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-007A74?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://doi.org/10.12785/ijcds/1571203472">
     <img src="https://img.shields.io/badge/Scopus%20Publication-E9711C?style=for-the-badge&logo=scopus&logoColor=white" alt="Publicación en Scopus" />
   </a>
   <a href="https://semestr-coral.vercel.app/">
-    <img src="https://img.shields.io/badge/Semestr%20Live-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Semestr Demo" />
+    <img src="https://img.shields.io/badge/Semestr%20Live-063231?style=for-the-badge&logo=vercel&logoColor=38D9C0" alt="Semestr Demo" />
   </a>
 </p>
 
