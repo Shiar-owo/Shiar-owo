@@ -4,17 +4,23 @@
 
 <p>
   <a href="https://www.linkedin.com/in/jhair-torres-chavez/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1B2A4A?style=for-the-badge&logo=linkedin&logoColor=F2B077" alt="LinkedIn" />
   </a>
   <a href="mailto:jhtorres.chavez@gmail.com">
-    <img src="https://img.shields.io/badge/Email-007A74?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-D96B38?style=for-the-badge&logo=gmail&logoColor=F5F2EB" alt="Email" />
   </a>
   <a href="https://doi.org/10.12785/ijcds/1571203472">
-    <img src="https://img.shields.io/badge/Scopus%20Publication-6E162B?style=for-the-badge&logo=scopus&logoColor=E8D5B7" alt="Publicación en Scopus" />
+    <img src="https://img.shields.io/badge/Scopus%20Publication-26355D?style=for-the-badge&logo=scopus&logoColor=F2B077" alt="Publicación en Scopus" />
   </a>
   <a href="https://semestr-coral.vercel.app/">
-    <img src="https://img.shields.io/badge/Semestr%20Live-0B282A?style=for-the-badge&logo=vercel&logoColor=E8D5B7" alt="Semestr Demo" />
+    <img src="https://img.shields.io/badge/Semestr%20Live-0F172E?style=for-the-badge&logo=vercel&logoColor=7C98FF" alt="Semestr Demo" />
   </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Remote%20(UTC--5)-D96B38?style=flat-square&labelColor=141D38" alt="Open to Work — Remote (UTC-5)" />
+  <img src="https://img.shields.io/badge/English-B2%20Cambridge-26355D?style=flat-square&labelColor=141D38" alt="English B2 Cambridge" />
+  <img src="https://img.shields.io/badge/Focus-Java%20%C2%B7%20Spring%20Boot-1B2A4A?style=flat-square&labelColor=141D38" alt="Focus Java Spring Boot" />
 </p>
 
 </div>
