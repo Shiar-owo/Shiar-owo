@@ -10,10 +10,10 @@
     <img src="https://img.shields.io/badge/Email-007A74?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://doi.org/10.12785/ijcds/1571203472">
-    <img src="https://img.shields.io/badge/Scopus%20Publication-7A0F2B?style=for-the-badge&logo=scopus&logoColor=white" alt="Publicación en Scopus" />
+    <img src="https://img.shields.io/badge/Scopus%20Publication-6E162B?style=for-the-badge&logo=scopus&logoColor=E8D5B7" alt="Publicación en Scopus" />
   </a>
   <a href="https://semestr-coral.vercel.app/">
-    <img src="https://img.shields.io/badge/Semestr%20Live-063231?style=for-the-badge&logo=vercel&logoColor=38D9C0" alt="Semestr Demo" />
+    <img src="https://img.shields.io/badge/Semestr%20Live-0B282A?style=for-the-badge&logo=vercel&logoColor=E8D5B7" alt="Semestr Demo" />
   </a>
 </p>
 
