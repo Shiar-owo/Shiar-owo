@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2942,100:1f4e79&height=190&section=header&text=Jhair%20Torres%20Ch%C3%A1vez&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Junior%20Backend%20Developer%20%C2%B7%20Java%20%26%20Spring%20Boot&descSize=18&descAlignY=60&animation=fadeIn" alt="Jhair Torres Chávez — Junior Backend Developer" width="100%" />
+<img src="./assets/banner.svg" alt="Jhair Torres Chávez — Junior Backend Developer" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/jhair-torres-chavez/">
