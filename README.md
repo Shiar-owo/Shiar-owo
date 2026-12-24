@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Jhair Torres Chávez — Junior Backend Developer" width="100%" />
+<img src="./assets/banner.png" alt="ShiarOwO — Jhair Torres Chávez · Junior Backend Developer" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/jhair-torres-chavez/">
